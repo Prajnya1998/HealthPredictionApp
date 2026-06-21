@@ -1,7 +1,7 @@
 import google.generativeai as genai
 
 genai.configure(
-    api_key=""YOUR_API_KEY"
+    api_key="YOUR_API_KEY"
 )
 
 def get_health_remark(glucose, haemoglobin, cholesterol):
